@@ -1,0 +1,28 @@
+# Секрети та конфігурація
+.env
+
+# Віртуальне оточення
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# База даних
+*.db
+data/
+
+# IDE та ОС
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
